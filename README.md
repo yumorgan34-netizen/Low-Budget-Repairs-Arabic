@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.2**](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,7 +23,7 @@
 | **اللعبة** | Low-Budget Repairs |
 | **المعرّف على Steam** | [3167920](https://store.steampowered.com/app/3167920) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.1 — 2026-12-25 |
+| **الإصدار** | v1.2 — 2026-12-25 |
 | **حجم الحزمة** | 75.8 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — برنامج تثبيت + ملفات ترجمة |
 
@@ -72,7 +72,7 @@ LowBudgetRepairsArabic.exe --uninstall --game "مسار مجلد اللعبة"
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile Low_Budget_Repairs_Arabic_v1.1.zip SHA256
+certutil -hashfile Low_Budget_Repairs_Arabic_v1.2.zip SHA256
 ```
 
 البصمة الصحيحة موجودة في `SHA256SUMS.txt`.
@@ -91,6 +91,11 @@ certutil -hashfile Low_Budget_Repairs_Arabic_v1.1.zip SHA256
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.2 — 2026-12-25
+
+- حزمة جديدة ببرنامج تثبيت محدّث (إصلاحات في البرنامج).
+- التعريب نفسه بلا تغيير في النصوص.
 
 ### v1.1 — 2026-12-25
 
