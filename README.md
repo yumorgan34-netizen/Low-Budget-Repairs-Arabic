@@ -1,0 +1,125 @@
+<div dir="rtl" align="center">
+
+# تعريب Low-Budget Repairs — إصلاحات الميزانية المحدودة
+
+تعريب عربي لِـ Low-Budget Repairs (نسخة Steam): نصوص اللعبة بالعربية، مع ضبط عرض النص العربي واتجاهه.
+
+![الإصدار](https://img.shields.io/github/v/release/yumorgan34-netizen/Low-Budget-Repairs-Arabic?style=flat-square&label=version&color=2ea44f)
+![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
+![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
+
+[**⬇️ تحميل التعريب v1.0**](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+
+</div>
+
+<div dir="rtl">
+
+## عن التعريب
+
+ترمّم شققًا من حقبة التسعينيات وتوازن بين السرعة والتكلفة والعميل: كل يوم عمل جديد بقراراته ومفاجآته. التعريب يغطّي **4,287 نصًا** (من أصل 4,380 نصًا في اللعبة): القوائم والإعدادات والعقود والرسائل والتنبيهات، مع ضبط عرض النص العربي واتجاهه.
+
+| | |
+|---|---|
+| **اللعبة** | Low-Budget Repairs |
+| **المعرّف على Steam** | [3167920](https://store.steampowered.com/app/3167920) |
+| **المنصة** | Steam · Windows |
+| **الإصدار** | v1.0 — 2026-12-25 |
+| **حجم الحزمة** | 39.5 م.ب |
+| **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
+
+## ما الذي يشمله
+
+- القوائم والإعدادات والعقود والرسائل والتنبيهات.
+- أسماء الأدوات والمواد والأعطال وأوصافها.
+- نصوص العمل اليومي التي تظهر أثناء اللعب.
+
+## قبل التثبيت
+
+- نسخة أصلية من **Low-Budget Repairs** على Steam (رقم اللعبة 3167920) — Windows.
+- إغلاق اللعبة تمامًا قبل التثبيت.
+- **Python 3.10 أو أحدث** لتشغيل أداة التثبيت (من python.org). لا تحتاج اتصالًا بالإنترنت.
+- ملفات اللعبة الأصلية يجب أن تكون غير معدّلة.
+
+## التثبيت
+
+1. أغلق اللعبة تمامًا من Steam.
+2. فك ضغط الحزمة في مجلد فارغ.
+3. انقر نقرًا مزدوجًا على `TML_Launcher.pyw`.
+4. اختر مجلد اللعبة (المجلد الذي فيه `LowBudgetRepairs.exe`)، ثم اضغط **تثبيت التعريب**.
+5. افتح اللعبة.
+
+بديل بسطر الأوامر من داخل مجلد الحزمة:
+
+```bat
+python apply_patch.py "مسار مجلد اللعبة"
+```
+
+الأداة تتحقق من الملفات، تأخذ نسخة احتياطية من الملفات الأصلية، ثم تثبّت التعريب. لا تُلمس ملفات الحفظ.
+
+## الإزالة والاستعادة
+
+1. أغلق اللعبة.
+2. شغّل الأداة نفسها واضغط **إزالة التعريب**، أو نفّذ:
+
+```bat
+python remove_patch.py "مسار مجلد اللعبة"
+```
+
+3. بديل دائم: Steam ← خصائص اللعبة ← الملفات المثبّتة ← **التحقق من سلامة ملفات اللعبة**.
+
+> النسخ الاحتياطية داخل مجلد اللعبة تُستخدم للاستعادة عند الإزالة. ملفات الحفظ خارج نطاق التعريب تمامًا.
+
+## التحقق من الحزمة
+
+```bat
+certutil -hashfile Low_Budget_Repairs_Arabic_v1.0.zip SHA256
+```
+
+البصمة الصحيحة موجودة في `SHA256SUMS.txt`. وللتحقق من ملفات الحزمة بعد فك الضغط:
+
+```bat
+python verify_patch.py
+```
+
+## تحذير برامج الحماية
+
+الأداة لا تتصل بالإنترنت، ولا تحتاج صلاحيات مدير، ولا تكتب في سجل النظام. بعض برامج الحماية تنبّه على سكربتات Python غير الموقّعة. لا تعطّل الحماية: استثنِ مجلد الحزمة أو افحص الملف في VirusTotal أو قارن البصمة في `SHA256SUMS.txt`.
+
+## حدود التعريب
+
+- لا توجد خانة لغة عربية منفصلة في اللعبة؛ تُستبدل النصوص الأصلية بالعربية.
+- الصور والنصوص المطبوعة فيها تبقى كما هي.
+- بعض النصوص الطويلة قد تُقص في الصناديق الضيقة.
+- إن ظهرت مربعات مكان الحروف، أرسل صورة الشاشة.
+- الترجمة غير رسمية، أُعدّت لهذه اللعبة وحدها؛ وأي تحديث من المطوّر قد يحتاج نسخة جديدة.
+- صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
+
+## سجل التغييرات
+
+### v1.0 — 2026-12-25
+
+- الإصدار الأول: نصوص اللعبة بالعربية (4,287 نصًا من أصل 4,380) مع ضبط عرض النص العربي واتجاهه.
+
+## الاعتمادات والحقوق
+
+- **اللعبة:** Low-Budget Repairs — تطوير Gray2RGB، نشر Simplicity Games وPlayWay S.A.
+- **القناة:** The Missing Level — ألعبني بالعربي · [يوتيوب](https://www.youtube.com/@TheMissingLevel) · [ريديت](https://www.reddit.com/user/playonarabic/)
+- **التوزيع:** مجاني، ويُمنع بيعه أو الانتفاع منه ماديًا.
+- **البلاغات:** Issues في المستودع
+
+> [!NOTE]
+> أسماء اللعبة وشعارها وأصولها ملك لأصحابها وناشريها. هذا المستودع يوزّع ملفات ترجمة من إنتاجنا فقط،
+> ولا يحتوي أي أصل من أصول اللعبة. التفاصيل في [NOTICE.md](NOTICE.md).
+
+</div>
+
+---
+
+## English
+
+An Arabic localization for Low-Budget Repairs (Steam): menus, settings, contracts, messages and alerts in Arabic, with correct Arabic text display and direction.
+
+Install: close the game, unzip the pack, double-click `TML_Launcher.pyw`, pick the game folder and press **تثبيت التعريب** (install). Requires Python 3.10 or newer. Remove with the same tool; verifying game files in Steam also works. Save files are never touched.
+
+Download the latest version from [Releases](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic/releases).
+This pack contains translation files only — no game assets. The game and its assets belong to their owners.
